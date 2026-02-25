@@ -1,0 +1,153 @@
+﻿gold_id,story_id,title,culture,corpus,text_chars,length_cat,has_full_text,text_file,annotator_c_arc,annotator_c_conflict,annotator_d_arc,annotator_d_conflict
+1,Siegfried_and_Chriemhilt,Siegfried and Chriemhilt,American,Ashliman,1247,short,TRUE,stories/001_Siegfried_and_Chriemhilt.txt,bittersweet,man_vs_supernatural,bittersweet,man_vs_supernatural
+2,The_Turkey_Herd,The Turkey Herd,Native American,Ashliman,1889,short,TRUE,stories/002_The_Turkey_Herd.txt,cautionary,man_vs_society,cautionary,man_vs_supernatural
+3,Winterkölbl,Winterkölbl,German,Ashliman,4552,medium,TRUE,stories/003_Winterkölbl.txt,triumphant,man_vs_man,triumphant,man_vs_man
+4,The_Girl_without_Hands_Schneller,The Girl without Hands (Schneller),Italian,Ashliman,13278,long,TRUE,stories/004_The_Girl_without_Hands_Schneller.txt,triumphant,man_vs_man,triumphant,man_vs_man
+5,The_Filial_Girl_Japan_736,The Filial Girl,Japanese,Ishivinal,1731,short,TRUE,stories/005_The_Filial_Girl.txt,didactic,man_vs_self,didactic,man_vs_self
+6,The_strange_visitor_England_314,The strange visitor,British,Ishivinal,2752,medium,TRUE,stories/006_The_strange_visitor.txt,horrific,man_vs_supernatural,horrific,man_vs_supernatural
+7,The_pea_blossom_Denmark_1278,The pea blossom,Danish,Ishivinal,6517,medium,TRUE,stories/007_The_pea_blossom.txt,didactic,man_vs_nature,triumphant,man_vs_nature
+8,The_Beggar_and_the_Five_Muffins_India_164,The Beggar and the Five Muffins,Indian,Ishivinal,6210,medium,TRUE,stories/008_The_Beggar_and_the_Five_Muffins.txt,cautionary,man_vs_self,ironic,man_vs_self
+9,Tales_of_the_Trolls_Sweden_379,Tales of the Trolls,Swedish,Ishivinal,3245,medium,TRUE,stories/009_Tales_of_the_Trolls.txt,horrific,man_vs_supernatural,horrific,man_vs_supernatural
+10,The_sea-maiden_Celtic_429,The sea-maiden,British,Ishivinal,16398,long,TRUE,stories/010_The_sea-maiden.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+11,Elder-tree_Mother_Denmark_1271,Elder-tree Mother,Danish,Ishivinal,16413,long,TRUE,stories/011_Elder-tree_Mother.txt,wondrous,man_vs_supernatural,wondrous,man_vs_fate
+12,Hans_the_Hedgehog_Germany_1151,Hans the Hedgehog,German,Ishivinal,10949,long,TRUE,stories/012_Hans_the_Hedgehog.txt,triumphant,man_vs_society,triumphant,man_vs_society
+13,The_Enchanted_Cave_Ireland_444,The Enchanted Cave,Irish,Ishivinal,29936,long,TRUE,stories/013_The_Enchanted_Cave.txt,bittersweet,man_vs_supernatural,bittersweet,man_vs_supernatural
+14,The_Sea_King_and_the_Magic_Jewels_Japan_34,The Sea King and the Magic Jewels,Japanese,Ishivinal,16586,long,TRUE,stories/014_The_Sea_King_and_the_Magic_Jewels.txt,bittersweet,man_vs_man,bittersweet,man_vs_supernatural
+15,Little_Wild-Rose_Romania_597,Little Wild-Rose,Romanian,Ishivinal,19972,long,TRUE,stories/015_Little_Wild-Rose.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+16,The_Gingerbread_Boy_Gingerbread,The Gingerbread Boy (Gingerbread),American,Ashliman,1894,short,TRUE,stories/016_The_Gingerbread_Boy_Gingerbread.txt,cautionary,man_vs_man,cautionary,man_vs_man
+17,The_Rotterdam,The Rotterdam,British,Ashliman,975,short,TRUE,stories/017_The_Rotterdam.txt,cautionary,man_vs_fate,cautionary,man_vs_fate
+18,The_Fishes_and_the_Cormorant,The Fishes and the Cormorant,French,Ashliman,2267,short,TRUE,stories/018_The_Fishes_and_the_Cormorant.txt,didactic,man_vs_man,didactic,man_vs_man
+19,Hanss_Katie,Hans's Katie,German,Ashliman,1233,short,TRUE,stories/019_Hanss_Katie.txt,comedic,man_vs_man,comedic,man_vs_self
+20,The_Fox_and_the_Crow,The Fox and the Crow,Greek,Ashliman,659,short,TRUE,stories/020_The_Fox_and_the_Crow.txt,didactic,man_vs_man,didactic,man_vs_man
+21,Buttadeu,Buttadeu,Italian,Ashliman,929,short,TRUE,stories/021_Buttadeu.txt,didactic,man_vs_fate,didactic,man_vs_fate
+22,The_Lad_and_the_Fox,The Lad and the Fox,Swedish,Ashliman,1214,short,TRUE,stories/022_The_Lad_and_the_Fox.txt,didactic,man_vs_self,didactic,man_vs_self
+23,Gwarwyn-a-throt,Gwarwyn-a-throt,British,Ashliman,3074,medium,TRUE,stories/023_Gwarwyn-a-throt.txt,ironic,man_vs_supernatural,ironic,man_vs_supernatural
+24,Frau_Holle,Frau Holle,German,Ashliman,4852,medium,TRUE,stories/024_Frau_Holle.txt,triumphant,man_vs_supernatural,didactic,man_vs_supernatural
+25,The_Crane_and_the_Fish,The Crane and the Fish,Indian,Ashliman,3162,medium,TRUE,stories/025_The_Crane_and_the_Fish.txt,cautionary,man_vs_man,cautionary,man_vs_man
+26,The_Devil_as_Partner,The Devil as Partner,Swiss,Ashliman,4330,medium,TRUE,stories/026_The_Devil_as_Partner.txt,ironic,man_vs_supernatural,ironic,man_vs_supernatural
+27,The_Story_of_the_Ogre,The Story of the Ogre,Italian,Ashliman,15193,long,TRUE,stories/027_The_Story_of_the_Ogre.txt,comedic,man_vs_man,triumphant,man_vs_supernatural
+28,The_Fire-God_China_90,The Fire-God,Chinese,Ishivinal,2054,short,TRUE,stories/028_The_Fire-God.txt,wondrous,man_vs_supernatural,wondrous,man_vs_supernatural
+29,Sun__Moon_and_Wind_go_out_to_dinner_India_842,"Sun, Moon and Wind go out to dinner",Indian,Ishivinal,2347,short,TRUE,stories/029_Sun_Moon_and_Wind_go_out_to_dinner.txt,cautionary,man_vs_fate,didactic,man_vs_supernatural
+30,Laotsze_China_95,Laotsze,Chinese,Ishivinal,3404,medium,TRUE,stories/030_Laotsze.txt,didactic,man_vs_supernatural,wondrous,man_vs_supernatural
+31,The_Wolf_and_the_Fox_Germany_1116,The Wolf and the Fox,German,Ishivinal,3792,medium,TRUE,stories/031_The_Wolf_and_the_Fox.txt,ironic,man_vs_man,ironic,man_vs_man
+32,The_Disobedient_Daughter_who_Married_a_Skull_Nigeria_212,The Disobedient Daughter who Married a Skull,Nigerian,Ishivinal,5052,medium,TRUE,stories/032_The_Disobedient_Daughter_who_Married_a_Skull.txt,cautionary,man_vs_supernatural,cautionary,man_vs_supernatural
+33,The_Golden_Lads_Scotland_1000,The Golden Lads,British,Ishivinal,10615,long,TRUE,stories/033_The_Golden_Lads.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+34,The_Fisherman_and_his_Wife_Germany_253,The Fisherman and his Wife,German,Ishivinal,9648,long,TRUE,stories/034_The_Fisherman_and_his_Wife.txt,cautionary,man_vs_self,cautionary,man_vs_self
+35,Pippo_Italy_618,Pippo,Italian,Ishivinal,9327,long,TRUE,stories/035_Pippo.txt,cautionary,man_vs_self,cautionary,man_vs_self
+36,Racehorse_Eggs,Racehorse Eggs,American,Ashliman,698,short,TRUE,stories/036_Racehorse_Eggs.txt,comedic,man_vs_man,comedic,man_vs_man
+37,Coyote_and_Pitch,Coyote and Pitch,American,Ashliman,1291,short,TRUE,stories/037_Coyote_and_Pitch.txt,comedic,man_vs_man,comedic,man_vs_supernatural
+38,Mother_Elstons_Bag_of_Nuts,Mother Elston's Bag of Nuts,British,Ashliman,2015,short,TRUE,stories/038_Mother_Elstons_Bag_of_Nuts.txt,comedic,man_vs_supernatural,comedic,man_vs_supernatural
+39,Two_Foxes_Steal_Herrings,Two Foxes Steal Herrings,British,Ashliman,697,short,TRUE,stories/039_Two_Foxes_Steal_Herrings.txt,comedic,man_vs_man,comedic,man_vs_man
+40,Jupiter_and_the_Monkey,Jupiter and the Monkey,Greek,Ashliman,487,short,TRUE,stories/040_Jupiter_and_the_Monkey.txt,didactic,man_vs_self,didactic,man_vs_self
+41,Count_Fiescos_Parrot,Count Fiesco's Parrot,Persian,Ashliman,473,short,TRUE,stories/041_Count_Fiescos_Parrot.txt,comedic,man_vs_man,comedic,man_vs_man
+42,How_Mr_Rabbit_Was_Too_Sharp_for_Mr_Fox,How Mr. Rabbit Was Too Sharp for Mr. Fox,American,Ashliman,3519,medium,TRUE,stories/042_How_Mr_Rabbit_Was_Too_Sharp_for_Mr_Fox.txt,ironic,man_vs_man,ironic,man_vs_man
+43,Jack_Horner_and_the_Innkeepers_Wife,Jack Horner and the Innkeeper's Wife,British,Ashliman,6206,medium,TRUE,stories/043_Jack_Horner_and_the_Innkeepers_Wife.txt,comedic,man_vs_man,comedic,man_vs_man
+44,The_Water-Man,The Water-Man,German,Ashliman,2761,medium,TRUE,stories/044_The_Water-Man.txt,comedic,man_vs_supernatural,comedic,man_vs_supernatural
+45,Story_of_the_Third_Brahman,Story of the Third Brahman,Indian,Ashliman,4699,medium,TRUE,stories/045_Story_of_the_Third_Brahman.txt,comedic,man_vs_man,comedic,man_vs_man
+46,Gidske,Gidske,British,Ashliman,9034,long,TRUE,stories/046_Gidske.txt,comedic,man_vs_self,comedic,man_vs_man
+47,The_Simple_Wife,The Simple Wife,Italian,Ashliman,9700,long,TRUE,stories/047_The_Simple_Wife.txt,comedic,man_vs_man,comedic,man_vs_man
+48,Juan_Gathers_Guavas_Philippines_807,Juan Gathers Guavas,Filipino,Ishivinal,933,short,TRUE,stories/048_Juan_Gathers_Guavas.txt,comedic,man_vs_man,comedic,man_vs_man
+49,Jack_Hannaford_England_290,Jack Hannaford,British,Ishivinal,3431,medium,TRUE,stories/049_Jack_Hannaford.txt,comedic,man_vs_man,comedic,man_vs_man
+50,The_Biter_Bit_Scotland_984,The Biter Bit,British,Ishivinal,14025,long,TRUE,stories/050_The_Biter_Bit.txt,ironic,man_vs_man,ironic,man_vs_man
+51,Respect_Old_Age,Respect Old Age,American,Ashliman,653,short,TRUE,stories/051_Respect_Old_Age.txt,didactic,man_vs_society,didactic,man_vs_man
+52,Phœbus_and_Boreas,Phœbus and Boreas,French,Ashliman,1267,short,TRUE,stories/052_Phœbus_and_Boreas.txt,didactic,man_vs_nature,didactic,man_vs_nature
+53,The_Man_the_Horse_the_Ox_and_the_Dog,"The Man, the Horse, the Ox, and the Dog",Greek,Ashliman,1268,short,TRUE,stories/053_The_Man_the_Horse_the_Ox_and_the_Dog.txt,didactic,man_vs_nature,didactic,man_vs_nature
+54,The_Future_Buddha_as_a_Wise_Judge,The Future Buddha as a Wise Judge,Indian,Ashliman,2675,short,TRUE,stories/054_The_Future_Buddha_as_a_Wise_Judge.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+55,The_Crow_and_Its_Ugly_Fledglings,The Crow and Its Ugly Fledglings,Roman,Ashliman,1841,short,TRUE,stories/055_The_Crow_and_Its_Ugly_Fledglings.txt,didactic,man_vs_self,didactic,man_vs_supernatural
+56,The_Parable_of_the_Three_Rings,The Parable of the Three Rings,German,Ashliman,3615,medium,TRUE,stories/056_The_Parable_of_the_Three_Rings.txt,didactic,man_vs_society,didactic,man_vs_society
+57,The_Rats_and_Their_Daughter_Japan,The Rats and Their Daughter (Japan),Japanese,Ashliman,3503,medium,TRUE,stories/057_The_Rats_and_Their_Daughter_Japan.txt,didactic,man_vs_nature,didactic,man_vs_nature
+58,How_the_Tinguian_Learned_to_Plant_Philippines_764,How the Tinguian Learned to Plant,Filipino,Ishivinal,2376,short,TRUE,stories/058_How_the_Tinguian_Learned_to_Plant.txt,wondrous,man_vs_supernatural,wondrous,man_vs_supernatural
+59,The_Sparrow_and_his_Four_Children_Germany_1201,The Sparrow and his Four Children,German,Ishivinal,5192,medium,TRUE,stories/059_The_Sparrow_and_his_Four_Children.txt,didactic,man_vs_nature,didactic,man_vs_nature
+60,The_Sun__A_Bushman_Legend__South Africa_195,The Sun. A Bushman Legend.,South African,Ishivinal,7454,medium,TRUE,stories/060_The_Sun_A_Bushman_Legend.txt,wondrous,man_vs_supernatural,wondrous,man_vs_supernatural
+61,Blue-Beard,Blue-Beard,American,Ashliman,1346,short,TRUE,stories/061_Blue-Beard.txt,cautionary,man_vs_man,cautionary,man_vs_man
+62,Laula,Laula,British,Ashliman,1247,short,TRUE,stories/062_Laula.txt,tragic,man_vs_man,tragic,man_vs_man
+63,The_Hand_of_Glory_Grose,The Hand of Glory (Grose),French,Ashliman,1349,short,TRUE,stories/063_The_Hand_of_Glory_Grose.txt,didactic,man_vs_supernatural,didactic,man_vs_supernatural
+64,Thieves_Lights_Arndt,Thieves' Lights (Arndt),German,Ashliman,2385,short,TRUE,stories/064_Thieves_Lights_Arndt.txt,horrific,man_vs_supernatural,horrific,man_vs_supernatural
+65,Red_Ridinghood,Red Ridinghood,Irish,Ashliman,1199,short,TRUE,stories/065_Red_Ridinghood.txt,tragic,man_vs_nature,tragic,man_vs_supernatural
+66,The_Old_Man_and_the_Wolf,The Old Man and the Wolf,Roman,Ashliman,1725,short,TRUE,stories/066_The_Old_Man_and_the_Wolf.txt,triumphant,man_vs_nature,triumphant,man_vs_nature
+67,The_Hand_of_Glory_Baring-Gould,The Hand of Glory (Baring-Gould),British,Ashliman,3225,medium,TRUE,stories/067_The_Hand_of_Glory_Baring-Gould.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+68,The_Grandmother,The Grandmother,French,Ashliman,2813,medium,TRUE,stories/068_The_Grandmother.txt,horrific,man_vs_supernatural,horrific,man_vs_supernatural
+69,The_Little_Boy_and_the_Wicked_tepmother,The Little Boy and the Wicked tepmother,Roman,Ashliman,4112,medium,TRUE,stories/069_The_Little_Boy_and_the_Wicked_tepmother.txt,tragic,man_vs_man,tragic,man_vs_man
+70,The_Brahman_Girl_That_Married_a_Tiger,The Brahman Girl That Married a Tiger,Indian,Ashliman,14546,long,TRUE,stories/070_The_Brahman_Girl_That_Married_a_Tiger.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+71,Teeny-Tiny_England_294,Teeny-Tiny,British,Ishivinal,1959,short,TRUE,stories/071_Teeny-Tiny.txt,horrific,man_vs_supernatural,horrific,man_vs_supernatural
+72,The_Galloping_Hessian_USA_492,The Galloping Hessian,American,Ishivinal,2767,medium,TRUE,stories/072_The_Galloping_Hessian.txt,ironic,man_vs_man,ironic,man_vs_man
+73,Andrew_Coffey_Celtic_435,Andrew Coffey,British,Ishivinal,6687,medium,TRUE,stories/073_Andrew_Coffey.txt,horrific,man_vs_supernatural,horrific,man_vs_supernatural
+74,The_Mouse_Tower_Germany_254,The Mouse Tower,German,Ishivinal,4048,medium,TRUE,stories/074_The_Mouse_Tower.txt,cautionary,man_vs_fate,cautionary,man_vs_supernatural
+75,The_Crane_that_Crossed_the_River_Native America_900,The Crane that Crossed the River,Native American,Ishivinal,7239,medium,TRUE,stories/075_The_Crane_that_Crossed_the_River.txt,horrific,man_vs_supernatural,triumphant,man_vs_supernatural
+76,Jupiter_and_the_Birds,Jupiter and the Birds,American,Ashliman,482,short,TRUE,stories/076_Jupiter_and_the_Birds.txt,ironic,man_vs_man,ironic,man_vs_society
+77,The_Milkmaid_and_Her_Bucket,The Milkmaid and Her Bucket,American,Ashliman,662,short,TRUE,stories/077_The_Milkmaid_and_Her_Bucket.txt,ironic,man_vs_self,ironic,man_vs_self
+78,The_Bridge_at_Kentchurch,The Bridge at Kentchurch,British,Ashliman,475,short,TRUE,stories/078_The_Bridge_at_Kentchurch.txt,ironic,man_vs_supernatural,ironic,man_vs_supernatural
+79,The_Foolish_Dragon,The Foolish Dragon,Chinese,Ashliman,1672,short,TRUE,stories/079_The_Foolish_Dragon.txt,ironic,man_vs_supernatural,ironic,man_vs_supernatural
+80,Lean_Lisa,Lean Lisa,German,Ashliman,2115,short,TRUE,stories/080_Lean_Lisa.txt,comedic,man_vs_man,comedic,man_vs_man
+81,The_Wolf_the_Mother_and_Her_Child_2,"The Wolf, the Mother, and Her Child (2)",Greek,Ashliman,646,short,TRUE,stories/081_The_Wolf_the_Mother_and_Her_Child_2.txt,didactic,man_vs_man,ironic,man_vs_man
+82,The_Lion_and_the_Hare_Crooke,The Lion and the Hare (Crooke),Indian,Ashliman,1033,short,TRUE,stories/082_The_Lion_and_the_Hare_Crooke.txt,ironic,man_vs_man,triumphant,man_vs_man
+83,A_Twelve-Month_Child,A Twelve-Month Child,Italian,Ashliman,691,short,TRUE,stories/083_A_Twelve-Month_Child.txt,comedic,man_vs_man,comedic,man_vs_man
+84,The_Devils_Bridge_Grimm337,The Devil's Bridge (Grimm337),Swiss,Ashliman,795,short,TRUE,stories/084_The_Devils_Bridge_Grimm337.txt,ironic,man_vs_supernatural,ironic,man_vs_supernatural
+85,Brother_Wolf_Still_in_Trouble,Brother Wolf Still in Trouble,American,Ashliman,6087,medium,TRUE,stories/085_Brother_Wolf_Still_in_Trouble.txt,ironic,man_vs_man,ironic,man_vs_man
+86,Sennuccio_and_Bedovina,Sennuccio and Bedovina,French,Ashliman,3531,medium,TRUE,stories/086_Sennuccio_and_Bedovina.txt,comedic,man_vs_man,comedic,man_vs_man
+87,Jogeshwars_Marriage,Jogeshwar's Marriage,Indian,Ashliman,5507,medium,TRUE,stories/087_Jogeshwars_Marriage.txt,comedic,man_vs_man,triumphant,man_vs_man
+88,The_Hashish_Eater_and_His_Bride,The Hashish Eater and His Bride,Persian,Ashliman,3246,medium,TRUE,stories/088_The_Hashish_Eater_and_His_Bride.txt,comedic,man_vs_self,comedic,man_vs_self
+89,The_Travelling_Scholar_from_Paradise,The Travelling Scholar from Paradise,German,Ashliman,13399,long,TRUE,stories/089_The_Travelling_Scholar_from_Paradise.txt,comedic,man_vs_man,ironic,man_vs_man
+90,The_giantess_s_apron-full_Wales_406,The giantess's apron-full,British,Ishivinal,1019,short,TRUE,stories/090_The_giantesss_apron-full.txt,ironic,man_vs_man,ironic,man_vs_man
+91,The_Fox_and_His_Cousin_Germany_1117,The Fox and His Cousin,German,Ishivinal,2039,short,TRUE,stories/091_The_Fox_and_His_Cousin.txt,ironic,man_vs_man,ironic,man_vs_man
+92,How_the_Monkey_Got_Food__When_He_Was_Hungry_Brazil_546,"How the Monkey Got Food
+When He Was Hungry",Brazilian,Ishivinal,2860,medium,TRUE,stories/092_How_the_Monkey_Got_Food_When_He_Was_Hungry.txt,ironic,man_vs_man,ironic,man_vs_man
+93,Lazy_Harry_Germany_1208,Lazy Harry,German,Ishivinal,5298,medium,TRUE,stories/093_Lazy_Harry.txt,comedic,man_vs_self,ironic,man_vs_self
+94,The_Tongue-cut_Sparrow_Japan_61,The Tongue-cut Sparrow,Japanese,Ishivinal,5265,medium,TRUE,stories/094_The_Tongue-cut_Sparrow.txt,cautionary,man_vs_man,didactic,man_vs_man
+95,Rabbit_and_the_Grain_Buyers_Canada_903,Rabbit and the Grain Buyers,Canadian,Ishivinal,11862,long,TRUE,stories/095_Rabbit_and_the_Grain_Buyers.txt,ironic,man_vs_man,ironic,man_vs_man
+96,The_Rattlesnakes_Vengeance,The Rattlesnake's Vengeance,American,Ashliman,2146,short,TRUE,stories/096_The_Rattlesnakes_Vengeance.txt,tragic,man_vs_nature,tragic,man_vs_supernatural
+97,What_Happened_to_a_Woman_Called_Truhana,What Happened to a Woman Called Truhana,British,Ashliman,979,short,TRUE,stories/097_What_Happened_to_a_Woman_Called_Truhana.txt,cautionary,man_vs_self,ironic,man_vs_self
+98,The_Cat_Mill,The Cat Mill,German,Ashliman,608,short,TRUE,stories/098_The_Cat_Mill.txt,ironic,man_vs_supernatural,triumphant,man_vs_supernatural
+99,Folliculus_and_His_Greyhound,Folliculus and His Greyhound,Roman,Ashliman,2487,short,TRUE,stories/099_Folliculus_and_His_Greyhound.txt,tragic,man_vs_self,tragic,man_vs_self
+100,Dharmabuddhi_and_Pâpabuddhi,Dharmabuddhi and Pâpabuddhi,German,Ashliman,5381,medium,TRUE,stories/100_Dharmabuddhi_and_Pâpabuddhi.txt,cautionary,man_vs_man,triumphant,man_vs_man
+101,The_Enchanted_Tsarévich,The Enchanted Tsarévich,Russian,Ashliman,5868,medium,TRUE,stories/101_The_Enchanted_Tsarévich.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+102,The_Wild_Man,The Wild Man,Greek,Ashliman,25418,long,TRUE,stories/102_The_Wild_Man.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+103,Katie_Grey,Katie Grey,Swedish,Ashliman,8860,long,TRUE,stories/103_Katie_Grey.txt,cautionary,man_vs_man,tragic,man_vs_man
+104,Mouse_and_Mouser_England_292,Mouse and Mouser,British,Ishivinal,1516,short,TRUE,stories/104_Mouse_and_Mouser.txt,horrific,man_vs_nature,tragic,man_vs_man
+105,The_Lord_s_Animals_and_the_Devil_s_Germany_1191,The Lord's Animals and the Devil's,German,Ishivinal,2014,short,TRUE,stories/105_The_Lords_Animals_and_the_Devils.txt,didactic,man_vs_supernatural,ironic,man_vs_supernatural
+106,Polly_s_Lover_USA_518,Polly's Lover,American,Ishivinal,2792,medium,TRUE,stories/106_Pollys_Lover.txt,tragic,man_vs_man,tragic,man_vs_man
+107,Titty_Mouse_and_Tatty_Mouse_England_298,Titty Mouse and Tatty Mouse,British,Ishivinal,4011,medium,TRUE,stories/107_Titty_Mouse_and_Tatty_Mouse.txt,comedic,man_vs_nature,tragic,man_vs_fate
+108,Gaffer_Death_Germany_245,Gaffer Death,German,Ishivinal,4937,medium,TRUE,stories/108_Gaffer_Death.txt,cautionary,man_vs_supernatural,cautionary,man_vs_supernatural
+109,The_magic_fiddle_India_821,The magic fiddle,Indian,Ishivinal,6917,medium,TRUE,stories/109_The_magic_fiddle.txt,triumphant,man_vs_supernatural,triumphant,man_vs_man
+110,The_Man_who_never_Laughed_Arab_186,The Man who never Laughed,Arabic,Ishivinal,14765,long,TRUE,stories/110_The_Man_who_never_Laughed.txt,cautionary,man_vs_self,tragic,man_vs_self
+111,The_Story_of_Sigurd_Scotland_1044,The Story of Sigurd,British,Ishivinal,16227,long,TRUE,stories/111_The_Story_of_Sigurd.txt,tragic,man_vs_fate,tragic,man_vs_fate
+112,The_swineherd_Denmark_1296,The swineherd,Danish,Ishivinal,8300,long,TRUE,stories/112_The_swineherd.txt,ironic,man_vs_man,ironic,man_vs_man
+113,The_Twelve_Brothers_Germany_1053,The Twelve Brothers,German,Ishivinal,11001,long,TRUE,stories/113_The_Twelve_Brothers.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+114,Little_Kathleen_and_Little_Terence_Ireland_471,Little Kathleen and Little Terence,Irish,Ishivinal,19017,long,TRUE,stories/114_Little_Kathleen_and_Little_Terence.txt,triumphant,man_vs_supernatural,horrific,man_vs_supernatural
+115,Leelinau__the_Lost_Daughter_Native America_894,"Leelinau, the Lost Daughter",Native American,Ishivinal,10850,long,TRUE,stories/115_Leelinau_the_Lost_Daughter.txt,tragic,man_vs_supernatural,tragic,man_vs_supernatural
+116,The_Pea_That_Made_a_Fortune,The Pea That Made a Fortune,American,Ashliman,1004,short,TRUE,stories/116_The_Pea_That_Made_a_Fortune.txt,triumphant,man_vs_nature,triumphant,man_vs_nature
+117,The_Golden_Fox,The Golden Fox,Czech,Ashliman,516,short,TRUE,stories/117_The_Golden_Fox.txt,ironic,man_vs_fate,triumphant,man_vs_fate
+118,Open_Simson,Open Simson!,German,Ashliman,990,short,TRUE,stories/118_Open_Simson.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+119,The_Reward_of_Kindness,The Reward of Kindness,American,Ashliman,5744,medium,TRUE,stories/119_The_Reward_of_Kindness.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+120,The_Devils_Bridge_Thomas286,The Devil's Bridge (Thomas286),British,Ashliman,4168,medium,TRUE,stories/120_The_Devils_Bridge_Thomas286.txt,ironic,man_vs_supernatural,ironic,man_vs_supernatural
+121,Stupid_Michel,Stupid Michel,German,Ashliman,4993,medium,TRUE,stories/121_Stupid_Michel.txt,comedic,man_vs_man,triumphant,man_vs_supernatural
+122,Singh_Rajah_and_the_Cunning_Little_Jackals,Singh Rajah and the Cunning Little Jackals,Indian,Ashliman,3898,medium,TRUE,stories/122_Singh_Rajah_and_the_Cunning_Little_Jackals.txt,ironic,man_vs_man,ironic,man_vs_man
+123,The_Midnight_Dance,The Midnight Dance,Russian,Ashliman,4889,medium,TRUE,stories/123_The_Midnight_Dance.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+124,The_Young_Giant,The Young Giant,German,Ashliman,14922,long,TRUE,stories/124_The_Young_Giant.txt,comedic,man_vs_man,triumphant,man_vs_man
+125,Pepelyouga,Pepelyouga,Serbian,Ashliman,9060,long,TRUE,stories/125_Pepelyouga.txt,triumphant,man_vs_man,triumphant,man_vs_supernatural
+126,Why_the_Monkey_Still_Has__a_Tail_Brazil_549,"Why the Monkey Still Has
+a Tail",Brazilian,Ishivinal,4186,medium,TRUE,stories/126_Why_the_Monkey_Still_Has_a_Tail.txt,didactic,man_vs_man,didactic,man_vs_man
+127,Dogedog_Philippines_777,Dogedog,Filipino,Ishivinal,4711,medium,TRUE,stories/127_Dogedog.txt,comedic,man_vs_man,comedic,man_vs_man
+128,The_sagacious_monkey_and_the_boar_Japan_18,The sagacious monkey and the boar,Japanese,Ishivinal,4759,medium,TRUE,stories/128_The_sagacious_monkey_and_the_boar.txt,bittersweet,man_vs_man,ironic,man_vs_man
+129,The_Black_Bull_of_Norroway_Scotland_964,The Black Bull of Norroway,British,Ishivinal,8533,long,TRUE,stories/129_The_Black_Bull_of_Norroway.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+130,Minnikin_Scotland_1038,Minnikin,British,Ishivinal,28234,long,TRUE,stories/130_Minnikin.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+131,Farmer_Weatherbeard_Scotland_1036,Farmer Weatherbeard,British,Ishivinal,15507,long,TRUE,stories/131_Farmer_Weatherbeard.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+132,The_flax_Denmark_1276,The flax,Danish,Ishivinal,8821,long,TRUE,stories/132_The_flax.txt,bittersweet,man_vs_fate,wondrous,man_vs_fate
+133,The_Two_Brothers_Germany_1103,The Two Brothers,German,Ishivinal,44667,long,TRUE,stories/133_The_Two_Brothers.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+134,The_Three_Enchanted_Princes_Italy_626,The Three Enchanted Princes,Italian,Ishivinal,13664,long,TRUE,stories/134_The_Three_Enchanted_Princes.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+135,The_bear_in_the_forest_hut_Poland_705,The bear in the forest hut,Polish,Ishivinal,16691,long,TRUE,stories/135_The_bear_in_the_forest_hut.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+136,The_Wandering_Jew_in_New_York_City,The Wandering Jew in New York City,American,Ashliman,1002,short,TRUE,stories/136_The_Wandering_Jew_in_New_York_City.txt,bittersweet,man_vs_fate,wondrous,man_vs_fate
+137,Le_Petit_Colin,Le Petit Colin,British,Ashliman,1750,short,TRUE,stories/137_Le_Petit_Colin.txt,wondrous,man_vs_supernatural,wondrous,man_vs_supernatural
+138,Prilling_and_Pralling_Is_Dead,Prilling and Pralling Is Dead,German,Ashliman,824,short,TRUE,stories/138_Prilling_and_Pralling_Is_Dead.txt,horrific,man_vs_supernatural,wondrous,man_vs_supernatural
+139,Rhamanta_or_Romantic_Divination,"Rhamanta, or Romantic Divination",British,Ashliman,4861,medium,TRUE,stories/139_Rhamanta_or_Romantic_Divination.txt,didactic,man_vs_fate,didactic,man_vs_fate
+140,The_Famous_History_of_Tom_Thumb,The Famous History of Tom Thumb,British,Ashliman,11479,long,TRUE,stories/140_The_Famous_History_of_Tom_Thumb.txt,comedic,man_vs_nature,comedic,man_vs_nature
+141,The_Jellyfish_and_the_Monkey,The Jellyfish and the Monkey,Japanese,Ashliman,16051,long,TRUE,stories/141_The_Jellyfish_and_the_Monkey.txt,cautionary,man_vs_man,triumphant,man_vs_man
+142,The_fairies__mint_Wales_403,The fairies' mint,British,Ishivinal,1518,short,TRUE,stories/142_The_fairies_mint.txt,wondrous,man_vs_supernatural,wondrous,man_vs_supernatural
+143,The_Tree_with_the_Agate_Beads_Philippines_766,The Tree with the Agate Beads,Filipino,Ishivinal,2102,short,TRUE,stories/143_The_Tree_with_the_Agate_Beads.txt,bittersweet,man_vs_supernatural,bittersweet,man_vs_supernatural
+144,The_Parsley_Queen_Japan_737,The Parsley Queen,Japanese,Ishivinal,1509,short,TRUE,stories/144_The_Parsley_Queen.txt,triumphant,man_vs_society,triumphant,man_vs_self
+145,The_Golden_Nugget_China_752,The Golden Nugget,Chinese,Ishivinal,5936,medium,TRUE,stories/145_The_Golden_Nugget.txt,didactic,man_vs_self,didactic,man_vs_self
+146,The_Hut_in_the_Forest_Russia_637,The Hut in the Forest,Russian,Ishivinal,6771,medium,TRUE,stories/146_The_Hut_in_the_Forest.txt,wondrous,man_vs_nature,wondrous,man_vs_nature
+147,The_Twelve_Dancing_Princesses_Scotland_1008,The Twelve Dancing Princesses,British,Ishivinal,20524,long,TRUE,stories/147_The_Twelve_Dancing_Princesses.txt,triumphant,man_vs_supernatural,triumphant,man_vs_supernatural
+148,Soup_from_a_sausage_skewer_Denmark_1291,Soup from a sausage skewer,Danish,Ishivinal,29560,long,TRUE,stories/148_Soup_from_a_sausage_skewer.txt,comedic,man_vs_society,wondrous,man_vs_fate
+149,The_dragon_s_tail_Germany_279,The dragon's tail,German,Ishivinal,21720,long,TRUE,stories/149_The_dragons_tail.txt,comedic,man_vs_self,comedic,man_vs_supernatural
+150,The_Tea-Kettle_Japan_32,The Tea-Kettle,Japanese,Ishivinal,9108,long,TRUE,stories/150_The_Tea-Kettle.txt,comedic,man_vs_supernatural,wondrous,man_vs_supernatural

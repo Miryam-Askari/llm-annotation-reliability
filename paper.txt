@@ -1,0 +1,257 @@
+Title
+
+How Reliable Is LLM Annotation Across Model Generations? A Cross-Model Agreement Study on Narrative Classification
+
+Abstract
+
+Large language models are increasingly deployed as text annotators, but whether their reliability can match careful human annotation remains contested. We present a controlled study in which two model generations—a widely deployed smaller model (GPT-4o-mini) and a flagship model (GPT-5.2)—independently annotate 150 folk narratives using an identical closed taxonomy with explicit decision boundaries. Under these constraints, the flagship model reaches substantial agreement with human annotators (arc κ = 0.661/0.638; conflict κ = 0.678), and these values fall within the 95% bootstrap confidence intervals of the human–human ceiling (arc κ = 0.752 [0.677, 0.822]; conflict κ = 0.794 [0.708, 0.868]). This overlap implies that, at this sample size, our CI-based uncertainty estimates do not clearly separate the flagship model’s reliability from the human ceiling (we do not claim formal equivalence). The smaller model does not: it achieves only κ ≈ 0.39–0.47 and exhibits systematic catch-all collapse, over-assigning broad labels (bittersweet, man_vs_self) at 2.8–3.9× the rate of the flagship model and of human annotators. Together, the results support a practical conclusion: closed taxonomies with explicit decision boundaries are a critical condition enabling near-human annotation reliability—but only for sufficiently capable models. Model generation is therefore a methodological variable that must be documented and validated, not assumed stable.
+
+1. Introduction
+
+Large language models (LLMs) are increasingly deployed as annotators—substituting for crowd workers or domain experts to label text at scale. The appeal is clear: fast, cheap, and scalable. But a basic question remains open:
+
+Can LLM annotation match the reliability of a careful human annotator—and if so, under what conditions?
+
+Prior work comparing LLMs to human labels often focuses on agreement with crowdworkers, finding mixed but frequently encouraging results (Gilardi et al., 2023; Ding et al., 2023). What is less studied is a controlled comparison where (i) the task is structurally difficult, (ii) the taxonomy is explicitly closed with decision boundaries, and (iii) the human reference is careful annotators applying the same written rules.
+
+We address this gap using folk narrative classification as a hard annotation testbed. Folk narratives require structural judgments—distinguishing cautionary from tragic, or man_vs_supernatural from man_vs_man—rather than surface topic or sentiment detection. We annotate two complementary narrative dimensions: emotional arc (9 categories) and conflict type (6 categories), using a single prompt that defines explicit decision boundaries and tie-break rules. We apply this prompt identically to two model generations (GPT-4o-mini and gpt-5.2) and to two independent human annotators.
+
+The central result is practically useful: under explicit constraints, a flagship LLM reaches agreement with careful human annotators that is not clearly separable from the human–human ceiling at this sample size (under bootstrap uncertainty). A smaller widely deployed model does not: it diverges substantially and systematically defaults to broad “safe” labels. The evidence supports three enabling conditions for near-human LLM annotation in this setting: (1) a closed taxonomy, (2) explicit decision boundaries, and (3) a sufficiently capable model. We directly demonstrate (1)+(2)+(3) with GPT-5.2; we show that dropping (3) (using GPT-4o-mini) breaks the result; and we provide qualitative evidence that unconstrained labeling without a closed taxonomy fails dramatically (Section 3).
+
+This paper is not about folklore. Folklore is the testbed. Our contributions are:
+
+A controlled demonstration that a flagship LLM, under explicit taxonomic constraints, reaches human-level agreement within our uncertainty estimates on a hard multi-class task.
+
+A characterization of systematic label drift (“catch-all collapse”) in a smaller model under the same constraints.
+
+A human-calibrated framework for interpreting what κ values mean in practice for constrained LLM annotation pipelines.
+
+2. Related Work
+2.1 LLMs as annotators
+
+A growing body of work evaluates whether LLMs can substitute for human annotators. Gilardi et al. (2023) find that ChatGPT can outperform crowdworkers on several political text classification tasks. Ding et al. (2023) evaluate GPT-3 across multiple NLP annotation settings and find substantial variation by task type, including systematic failures on harder tasks. Pangakis et al. (2023) argue that automated annotation requires explicit validation against human reference labels regardless of apparent model capability, and propose a workflow for doing so—an approach this study directly implements. Kristensen-McLachlan et al. (2025) emphasize that chatbot reliability is inconsistent across tasks, even within a single evaluation framework. A recent survey synthesizes LLM-based annotation and highlights reliability as a central unresolved question (Tan et al., 2024).
+
+Most of this literature compares a single model to a human reference (often crowdwork) and rarely asks whether reliability depends on model generation under fixed constraints. Our study isolates generation effects by holding the prompt, taxonomy, and texts constant and introducing a careful human ceiling.
+
+2.2 Annotation methodology and agreement metrics
+
+Cohen’s κ is a standard instrument for categorical agreement, correcting for chance agreement in multi-class settings (Cohen, 1960). Landis & Koch (1977) provide a widely used interpretive scale. Snow et al. (2008) show that non-experts can achieve strong agreement when given clear guidelines, motivating careful guideline design rather than reliance on domain expertise alone. Our prompt and guideline design follows this principle: we invest in explicit decision boundaries to make the task learnable by both humans and models.
+
+2.3 Disagreement as signal
+
+Recent work argues that label variation can reflect genuine ambiguity rather than noise, and that disagreement may be modeled rather than eliminated (Plank, 2022). Our framing is complementary: under a closed taxonomy with explicit decision boundaries intended to force a single label, residual disagreement is primarily diagnostic of annotation instability (or capability limitations) rather than interpretive richness.
+
+3. Background: Why Closed Taxonomies
+
+Before this study, an earlier unconstrained attempt on the same corpus revealed a predictable failure mode. GPT-4o-mini was asked to extract thematic concepts in free text with no fixed label list. The result was severe label explosion: hundreds of near-synonymous strings (e.g., “cunning,” “cleverness,” “wit,” “resourcefulness”) that made cross-story comparison impossible. This behavior is expected: LLMs optimize for plausible output rather than taxonomic consistency.
+
+Closed taxonomies solve this directly by (i) specifying a valid label set and (ii) rejecting any output outside that set. This paper takes closed-taxonomy annotation as the starting point. The question is not whether constraints help (they do), but whether reliability remains stable—and at what level—across model generations once the same constraints are applied.
+
+4. Annotation Domain and Taxonomy Construction
+4.1 Why folk narrative
+
+Folk narrative is selected as the annotation testbed on six grounds: (1) full-text availability in publicly accessible collections; (2) cultural breadth spanning approximately 130 cultures; (3) accessibility enabling reproducible retrieval via URLs and bibliographic references (with redistribution limits); (4) established theoretical foundations in narrative scholarship (e.g., Propp, 1928; Lévi-Strauss, 1963; Dundes, 1965; Bascom, 1965); (5) genuine interpretive difficulty—the same tale can plausibly be cautionary or tragic, comedic or ironic depending on which register is foregrounded; and (6) reduced memorization risk relative to highly canonical Western texts.
+
+The interpretive difficulty is a feature: a task where agreement is trivial cannot reveal capability differences between model generations.
+
+4.2 Why two dimensions: arc and conflict
+
+We annotate two orthogonal narrative dimensions: emotional arc (what happens to the protagonist emotionally) and conflict type (what structural force drives the plot). Orthogonality means any combination is possible, and annotating both yields two independent agreement measurements. If capability-driven divergence is systematic, it should appear on both dimensions—which it does.
+
+4.3 Emotional arc: nine categories
+
+We use a nine-class arc taxonomy derived from established narrative theory: tragic, triumphant, comedic, ironic (from Frye, 1957) plus cautionary, didactic, wondrous, horrific, and bittersweet to capture folk registers underrepresented by Western literary frameworks. Explicit decision boundaries for confusable pairs (cautionary vs. tragic; triumphant vs. comedic; horrific vs. cautionary; didactic vs. cautionary; bittersweet vs. tragic; wondrous vs. triumphant) are included verbatim in the annotation prompt and human guidelines. The full prompt appears in Appendix A.
+
+4.4 Conflict type: six categories
+
+We extend the standard four-way taxonomy (man_vs_man, man_vs_nature, man_vs_self, man_vs_society) with two categories required for folk narrative: man_vs_supernatural (magical agents, spirits, enchanted objects as primary antagonists) and man_vs_fate (conflict with prophecy or cosmic inevitability, distinct from self and supernatural). Tie-break rules for common confusions (supernatural vs. man; society vs. man; self vs. others) are included in the prompt.
+
+5. Method
+5.1 Corpus
+
+We assembled a background corpus of 2,338 English narrative texts from three sources: (i) stories scraped from Fairytalez’s region-indexed folklore collections, (ii) Tales of Ancient Persia (Picard, 1993), and (iii) the trilogy repository of reference datasets for folktale motifs, tale types, and annotated texts. Portions of these sources are copyrighted; we therefore do not redistribute full story texts (Data Availability). After filtering out non-narrative entries and incomplete texts, 2,338 verified narratives remained for sampling. This corpus serves as the sampling universe for the gold set; our reliability results are computed on the gold set only.
+
+5.2 Gold set sampling (N = 150)
+
+Why 150. 150 is the smallest sample that supports minimum per-class representation across a 9-way taxonomy, tractable human annotation, and low model cost.
+
+Why stratified. Random sampling would yield too few examples in rare categories, limiting per-class diagnostics. Stratified sampling ensures every arc category is represented.
+
+Procedure. Stories were sampled from arc strata, with rare categories oversampled up to 4.5×, and with secondary balancing over story length and cultural diversity.
+
+Gold set profile (N = 150). Short (<2,000 chars) = 58; medium (2,000–10,000) = 52; long (>10,000) = 40; 27 cultures; median length 3,704; max 44,667. Western cultures are over-represented (Limitations).
+
+5.3 Prompt and schema
+
+A single prompt is used for both models and as the basis for human guidelines. It specifies: (i) exactly one arc label and one conflict label from a closed vocabulary; (ii) a response parser that rejects outputs outside the valid set; (iii) explicit decision boundaries and tie-break rules; (iv) an UNCERTAIN option requiring two candidates and a one-sentence justification; and (v) an evidence field requiring a quote or paraphrase supporting each label. The prompt is identical for both models. Full text appears in Appendix A.
+
+5.4 Models and annotation procedure
+
+We run deterministic decoding (temperature = 0) for both models.
+
+Annotator	Role	Settings
+GPT-4o-mini	smaller deployed model	temperature=0; gpt-4o-mini
+GPT-5.2	flagship model	temperature=0; gpt-5.2
+Sepehr Shamsaie (Annotator 1)	human annotator	independent, blind
+Maryam Askari (Annotator 2)	human annotator	independent, blind
+
+Model runs. Each story was submitted independently with resume logic. GPT-4o-mini returned 149 usable arc labels (story #138 returned UNCERTAIN: “bittersweet vs. horrific; ending evokes both loss and uncanny dread”) and 150 conflict labels. GPT-5.2 returned 150/150.
+
+Human annotation. Two annotators (Sepehr Shamsaie and Maryam Askari) independently labeled all 150 stories using the same written guidelines, blind to each other and to any model output. Both annotators hold graduate-level training and are proficient readers of English narrative texts. Maryam Askari is a graduate of Sharif University of Technology; Sepehr Shamsaie is a graduate of Shahid Beheshti University (SBU).
+
+5.5 Metrics and uncertainty
+
+Primary metric: Cohen’s κ for multi-class categorical agreement. We report exact agreement, κ, and 95% bootstrap confidence intervals (2,000 resamples; seed = 42). We use Landis & Koch’s (1977) scale only as a descriptive guide.
+
+6. Results: Cross-Model Agreement
+6.1 Overall cross-model agreement
+Dimension	N	Exact agreement	κ	95% CI	Interpretation
+Emotional arc	149*	81/149 = 54.4%	0.474	[0.381, 0.562]	moderate
+Conflict type	150	88/150 = 58.7%	0.443	[0.346, 0.539]	moderate
+
+*Story #138 excluded from arc computation for GPT-4o-mini pairs (UNCERTAIN); GPT-5.2 labeled it wondrous.
+
+Cross-model agreement is consistently moderate. Under identical prompting, the two model generations agree on only about half of the arc labels.
+
+6.2 Systematic divergence: catch-all collapse
+
+Disagreement is not symmetric noise; it concentrates in a stable label-drift pattern.
+
+Emotional arc frequencies
+
+Label	GPT-4o-mini	GPT-5.2	Ratio
+bittersweet	39	10	3.9× (4o-mini higher)
+ironic	6	20	3.3× (5.2 higher)
+didactic	6	16	2.7× (5.2 higher)
+horrific	3	8	2.7× (5.2 higher)
+cautionary	32	27	similar
+triumphant	31	32	similar
+comedic	17	20	similar
+tragic	10	10	identical
+wondrous	5	6	similar
+
+Conflict type frequencies
+
+Label	GPT-4o-mini	GPT-5.2	Ratio
+man_vs_self	42	15	2.8× (4o-mini higher)
+man_vs_supernatural	39	68	1.7× (5.2 higher)
+man_vs_man	47	49	similar
+man_vs_nature	18	11	1.6× (4o-mini higher)
+man_vs_society	4	4	identical
+man_vs_fate	0	2	—
+
+Interpretation. GPT-4o-mini collapses into broad labels that are difficult to falsify (bittersweet, man_vs_self) when ambiguity remains, while GPT-5.2 commits more often to specific labels under the same decision rules. The same pattern appears in both dimensions, suggesting a capability-driven divergence rather than random variance.
+
+6.3 Maximum disagreement cases
+
+23 stories (15.3%) show disagreement on both dimensions simultaneously. These cases lie on explicit decision boundaries and are diagnostic: the smaller model resolves ambiguity toward broad labels; the flagship resolves toward specific labels.
+
+7. Results: Model vs. Human Agreement
+7.1 Human–human agreement (ceiling)
+Dimension	N	Exact agreement	κ	95% CI	Interpretation
+Emotional arc	150	118/150 = 78.7%	0.752	[0.677, 0.822]	substantial
+Conflict type	150	128/150 = 85.3%	0.794	[0.708, 0.868]	substantial
+
+Two humans applying the same written decision boundaries achieve substantial agreement, validating that the taxonomy is learnable and consistently applicable.
+
+7.2 Full pairwise κ with confidence intervals
+
+Arc comparisons exclude story #138 for GPT-4o-mini pairs (N = 149); all others N = 150.
+
+Pair	Arc κ	Arc 95% CI	Conflict κ	Conflict 95% CI
+Annotator 1 vs Annotator 2 (human ceiling)	0.752	[0.677, 0.822]	0.794	[0.708, 0.868]
+Annotator 1 vs GPT-5.2	0.661	[0.574, 0.742]	0.678	[0.583, 0.766]
+Annotator 2 vs GPT-5.2	0.638	[0.546, 0.719]	0.678	[0.588, 0.766]
+Annotator 1 vs GPT-4o-mini	0.375	[0.290, 0.461]	0.471	[0.370, 0.564]
+Annotator 2 vs GPT-4o-mini	0.411	[0.324, 0.491]	0.414	[0.317, 0.510]
+GPT-4o-mini vs GPT-5.2	0.474	[0.381, 0.562]	0.443	[0.346, 0.539]
+
+How we interpret uncertainty. CI overlap is not a proof of equivalence, but it is a useful diagnostic: with N=150 and bootstrap uncertainty, we cannot sharply separate GPT-5.2’s agreement with either human annotator from the human ceiling.
+
+7.3 Key findings
+
+Finding 1 — Under explicit constraints, a flagship LLM reaches human-level agreement within uncertainty.
+GPT-5.2’s agreement with each annotator (arc κ = 0.661 with Annotator 1, 0.638 with Annotator 2; conflict κ = 0.678 with both) falls within the human ceiling confidence intervals, so our CI-based uncertainty does not clearly distinguish the flagship’s reliability from the ceiling at this sample size.
+
+Finding 2 — Smaller-model catch-all collapse is confirmed as error, not alternative interpretation.
+GPT-4o-mini’s agreement with humans is far below the ceiling and exhibits extreme over-assignment of broad labels. The two human annotators assign bittersweet to 7 and 4 stories respectively and man_vs_self to 16 and 15, versus GPT-4o-mini’s 39 and 42. Two independent humans using the same decision rules do not reproduce the smaller model’s broad-label defaults, supporting that this pattern reflects annotation error rather than legitimate alternative interpretation.
+
+Finding 3 — Model generation is a robust source of annotation variance.
+GPT-5.2 and GPT-4o-mini are cleanly separated on arc reliability by non-overlapping CIs, and cross-model κ remains only moderate. Model generation should therefore be treated like annotator identity.
+
+Finding 4 — Conflict is more reliably annotated than arc.
+Conflict κ exceeds arc κ across pairs, consistent with conflict being structurally simpler and more rule-governed than emotional arc.
+
+8. Limitations
+
+Two models, single provider. Both models are from the same provider; replication across other model families is open.
+
+Single domain and label type. Narrative multi-class classification may not generalize to binary labels, span annotation, or non-narrative text.
+
+Gold set cultural imbalance. Western cultures are over-represented; subgroup reliability may differ.
+
+No formal equivalence test. CI overlap supports “not clearly distinguishable” at this N but does not establish equivalence. A permutation or equivalence framework could formalize this comparison.
+
+9. Discussion
+9.1 When can LLM annotation match careful human reliability?
+
+This study supports a conditional answer: a flagship model can reach human-level agreement when the task is expressed as an explicit closed taxonomy with decision boundaries. The same written rules that enable two humans to reach κ ≈ 0.75–0.79 also enable the flagship model to approach that ceiling, while a smaller model fails under the same constraints. This suggests that “LLM annotation reliability” is an interaction between task form (closed taxonomy), instruction quality (decision boundaries + tie-break rules), and model capability.
+
+9.2 Catch-all collapse as a capability signature
+
+The smaller model’s behavior is structured rather than random: it defaults to broad labels that remain superficially defensible under ambiguity. In practice, catch-all collapse is diagnosable even before human validation: a single label appearing at multiples of expected frequency is a warning signal of capability-driven drift.
+
+9.3 Recommendations for practitioners
+
+Use a closed taxonomy and reject outputs outside the valid set.
+
+Include explicit decision boundaries and tie-break rules for confusable pairs.
+
+Prefer sufficiently capable models for tasks requiring structural interpretation.
+
+Treat model generation as a methodological variable and do not mix generations without explicit reliability checks.
+
+Establish a human ceiling for your taxonomy before interpreting κ values as acceptable.
+
+10. Conclusion
+
+Under an identical closed-taxonomy prompt with explicit decision boundaries, a flagship LLM achieves agreement with careful human annotators that we cannot clearly distinguish from the human–human ceiling at this sample size (under bootstrap uncertainty). A smaller widely deployed model does not: it reaches only κ ≈ 0.39–0.47 and systematically collapses toward broad catch-all labels at 2.8–3.9× human and flagship rates. Closed taxonomies and decision boundaries are necessary but not sufficient: they enable near-human reliability only when paired with a sufficiently capable model. For practitioners, model generation is not an interchangeable implementation detail—it determines whether an LLM annotation pipeline operates near a human ceiling or substantially below it.
+
+Data Availability 
+
+Because portions of the corpus originate from copyrighted sources (e.g., Fairytalez site content and published retellings), we release gold-set identifiers (URLs / bibliographic references), annotation guidelines, human labels, model outputs, and analysis code, but do not redistribute full story texts.
+
+References 
+
+Cohen, J. (1960). A coefficient of agreement for nominal scales. Educational and Psychological Measurement, 20(1), 37–46.
+
+Ding, B., et al. (2023). Is GPT-3 a Good Data Annotator? ACL 2023.
+
+Dundes, A. (1965). The Study of Folklore. Prentice-Hall.
+
+Bascom, W. (1965). The forms of folklore: prose narratives. Journal of American Folklore, 78(307), 3–20.
+
+Gilardi, F., Alizadeh, M., & Kubli, M. (2023). ChatGPT outperforms crowd-workers for text-annotation tasks. PNAS, 120(30).
+
+Kristensen-McLachlan, R. D., et al. (2025). Are chatbots reliable text annotators? Sometimes. PNAS Nexus, 4(4).
+
+Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for categorical data. Biometrics, 33(1), 159–174.
+
+Lévi-Strauss, C. (1963). Structural Anthropology. Basic Books.
+
+Pangakis, N., Wolken, S., & Fasching, N. (2023). Automated annotation with generative AI requires validation. arXiv:2306.00176.
+
+Picard, B. L. (1993). Tales of Ancient Persia. Oxford University Press.
+
+Plank, B. (2022). The “Problem” of human label variation: On ground truth in data, modeling and evaluation. EMNLP 2022.
+
+Propp, V. (1928). Morphology of the Folktale.
+
+Snow, R., O’Connor, B., Jurafsky, D., & Ng, A. (2008). Cheap and fast—but is it good? Evaluating non-expert annotations for natural language tasks. EMNLP 2008.
+
+Tan, Z., et al. (2024). Large language models for data annotation and synthesis: A survey. EMNLP 2024.
+
+Corpus sources:
+Fairytalez Regions: https://fairytalez.com/regions/
+
+Trilogy repository: https://github.com/j-hagedorn/trilogy

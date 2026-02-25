@@ -1,0 +1,152 @@
+ANNOTATION GUIDELINES (v1.1)
+
+==============================
+
+TASK
+
+Read each story and assign exactly ONE label from each of the two taxonomies below.
+Use UNCERTAIN only if you genuinely cannot decide after careful consideration.
+Label independently — do not discuss with other annotators until after you finish.
+
+══════════════════════════════════════════════════════════════════════
+EMOTIONAL ARC (9 labels + UNCERTAIN)
+══════════════════════════════════════════════════════════════════════
+Label the OVERALL shape of the story's emotional journey from start to end.
+Focus on how the audience is expected to feel at the close, not individual scenes.
+
+When uncertain, prioritize the final outcome and intended audience feeling over mid-story tone.
+
+TRAGIC
+Story ends in genuine loss, death, or destruction of what was valued.
+Emotional movement: positive/neutral opening → negative ending.
+Key signal: the protagonist does not recover; the ending feels like a fall.
+Decision boundary vs. CAUTIONARY:
+tragic → the emotional loss is the point; audience mourns
+cautionary → the lesson ("don't be greedy") is the point; audience is warned
+Examples: Orpheus and Eurydice, Oedipus, Romeo & Juliet variants
+
+TRIUMPHANT
+Protagonist overcomes meaningful adversity and succeeds.
+Emotional movement: negative/difficult opening → positive resolution.
+Key signal: victory, rescue, reward, reunion — hard-won and emotionally satisfying.
+Decision boundary vs. COMEDIC:
+triumphant → stakes are real and the struggle matters
+comedic → tone is light/playful and resolution is primarily humorous/social
+Examples: Cinderella, Jack and the Beanstalk, hero-slays-monster tales
+
+CAUTIONARY
+Warning tale where flaws or bad choices lead to punishment.
+Emotional movement: neutral setup → negative consequence + explicit moral frame.
+Key signal: greed, pride, disobedience punished; moral message is foregrounded.
+Decision boundary vs. TRAGIC:
+cautionary → moral lesson is primary; you nod and think "serves them right"
+tragic → emotional devastation is primary; you grieve with the protagonist
+Examples: King Midas (gold curse), Bluebeard, "don't open that door" tales
+
+IRONIC
+Outcome subverts expectations; the ending reverses what the story seemed to promise.
+Key signal: twist/reversal is the core mechanism (reward→punishment, loser→winner, etc.).
+Decision boundary vs. COMEDIC:
+ironic → a reversal/twist is the core mechanism
+comedic → no central twist; humor/social resolution is the core mechanism
+Examples: Trickster-is-tricked tales, O. Henry-style reversals
+
+BITTERSWEET
+Mixed ending — something is gained but something real is also lost.
+Key signal: partial success; audience feels both satisfaction and sorrow.
+Decision boundary vs. TRAGIC: some genuine positive outcome must exist.
+Decision boundary vs. TRIUMPHANT: real cost or loss must accompany the gain.
+Examples: The Little Mermaid (original Andersen), sacrifice tales, reunion after long loss
+
+COMEDIC
+Humorous or absurd tone with a positive (often socially integrating) resolution.
+Key signal: humor, misunderstandings, clever foolishness; ending restores social harmony.
+Danger may occur, but it is framed playfully or deflated; the intent is humor.
+Decision boundary vs. TRIUMPHANT: comedic is primarily humorous/social rather than heroic victory.
+Decision boundary vs. IRONIC: comedic has no central twist; ironic has a reversal.
+Examples: Fool tales, clever-peasant-outwits-lord jokes, animal farces
+
+WONDROUS
+Awe, enchantment, and wonder are the dominant emotional register.
+Key signal: magic that inspires awe rather than fear; transformation experienced as gift or revelation.
+Wondrous may end neutral or gently positive; payoff is “wow,” not necessarily “they won.”
+Decision boundary vs. TRIUMPHANT: wondrous centers the experience of the magical, not victory.
+Examples: Enchanted forest tales, transformation-as-gift stories, awe-inspiring divine gifts
+
+HORRIFIC
+Fear, dread, and darkness dominate throughout. No reassuring moral frame.
+Key signal: monsters, violation of natural order, uncanny dread; audience is scared.
+Decision boundary vs. CAUTIONARY: horrific = primary emotion is dread, not lesson.
+Examples: Ghost stories, cannibal tales, Bluebeard's chamber (if dread dominates)
+
+DIDACTIC
+Instructional/educational tone; the story is a vehicle for a lesson or wisdom.
+Emotional register: often flatter/neutral; explicit teaching is foregrounded.
+Decision boundary vs. CAUTIONARY:
+didactic → teaches positively ("do X, and you will prosper")
+cautionary → warns negatively ("do Y, and you will suffer")
+Examples: Aesop's fables, Panchatantra wisdom tales
+
+UNCERTAIN
+Use only if you genuinely cannot decide between two arcs after careful consideration.
+When using UNCERTAIN, write exactly two candidates (X vs Y) and one sentence why.
+
+══════════════════════════════════════════════════════════════════════
+CONFLICT TYPE (6 labels + UNCERTAIN)
+══════════════════════════════════════════════════════════════════════
+Label the PRIMARY conflict — the one that drives most of the plot and/or the climax.
+If two conflicts are equally central, use UNCERTAIN and note both.
+
+MAN_VS_MAN
+Central conflict is between people (or groups of people).
+Includes: rivalry, betrayal, war, competition, trickery between characters.
+
+MAN_VS_NATURE
+Central conflict is with natural forces: storms, beasts, wilderness, drought.
+Key signal: antagonist is the environment or an animal without magical powers.
+
+MAN_VS_SELF
+Internal conflict: guilt, temptation, identity crisis, moral dilemma.
+Use only when the protagonist’s internal struggle is the main engine; external events are secondary.
+
+MAN_VS_SOCIETY
+Protagonist struggles against social rules, norms, class, or institutions.
+Includes: unjust laws, outcast status, forbidden love due to social prohibition.
+Use when the “opponent” is primarily a system/norm rather than a single person.
+
+MAN_VS_SUPERNATURAL
+Conflict with gods, demons, spirits, witches, monsters with magical powers.
+Key signal: the main obstacle has powers beyond normal human/natural capacity.
+
+MAN_VS_FATE
+Protagonist struggles against destiny, cosmic inevitability, or unavoidable doom.
+Key signal: outcome is framed as inevitable/cosmic; attempts to avoid it fail.
+A named prophecy is evidence but NOT required.
+
+Tie-break rules (use these before UNCERTAIN):
+
+supernatural vs man: if the main obstacle or final showdown depends on a supernatural power/being → man_vs_supernatural; if magic is incidental and the struggle is mainly interpersonal → man_vs_man.
+
+society vs man: if the main obstacle is a law/norm/institution more than a particular person → man_vs_society; otherwise → man_vs_man.
+
+self vs others: choose man_vs_self only if internal struggle is clearly primary; otherwise choose the dominant external conflict.
+
+UNCERTAIN
+Use only if you genuinely cannot decide between two conflicts after tie-break rules.
+Write exactly two candidates (X vs Y) and one sentence why.
+
+══════════════════════════════════════════════════════════════════════
+PROCEDURE
+══════════════════════════════════════════════════════════════════════
+
+Read the story in the annotation_text column of annotation_sheet.csv.
+If the text ends with "[... text continues — see stories/ folder ...]",
+open the corresponding file listed in the text_file column to read the full story.
+
+Assign emotional_arc based on the OVERALL arc, prioritizing the ending outcome.
+
+Assign conflict_type based on the PRIMARY conflict driving the plot/climax.
+
+If using UNCERTAIN, write exactly two candidates + one sentence reason.
+
+Work independently. Do not compare answers until your batch is complete.
